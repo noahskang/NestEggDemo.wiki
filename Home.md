@@ -1,10 +1,20 @@
 # Welcome to the NestEggDemo wiki!
 
-## Problem Statement / 
+# Problem Statement
 “As a tenant I want to see the current status of my lease at a glance, and have instant access to important actions like paying rent and reporting maintenance issues.”
 [Full Project Guidelines](https://docs.google.com/document/d/1yglfaKPdiqf2WkTCSGhc9v3YeS2WUnlDj_EVHXUZTNk/edit)
 
-I spent most of my time thinking through the interaction on the home page.
+## I started by listing out some MVPS / basic functionality I wanted to build out.
+* RENT:
+	* ability to pay for rent / view past payments
+* APPLIANCES
+	* report problems on appliances.
+* UTILITIES
+	* view utilities
+* BASIC NOTIFICATIONS
+	* Rent is Due
+
+I spent a lot of my time thinking through the interaction on the home page.
 Some of the things I was thinking through were: 
 * What are the fundamental elements users need to see on this page? / What are the *most common use cases*?
 * How do I want users to *navigate* through my application? 
@@ -37,4 +47,15 @@ I iterated through several different designs for the home page
 # Example Mockups of Internal Pages
 ![ReportProblem](https://s3.us-east-2.amazonaws.com/nestegg-demo/ReportProblem.png)
 ![Maintenance](https://s3.us-east-2.amazonaws.com/nestegg-demo/Maintenance.png)
+
+# Progress...
+(see the expo app for this: https://expo.io/@noahskang/NestEggDemo)
+
+# Retro / Future Changes
+* There's a LOT that this App needs in terms of improvements. I wasn't able to do 1/3 as much as I originally set out to do. This is partly because it took me a lot longer just to set up and bootstrap my application than I initially predicted. It's been a while since I've coded with react-native, and I had to brush up + adapt to changes that have been made in the past year... But needless to say, ended up backtracking and re-doing things at several points. 
+
+### Some things that I would want to do in the immediate near future:
+* build out the other features. (make rent payments, etc.)
+* add responsive CSS (i designed for iPhone 6, but the styles aren't fully responsive)
+* do some basic user testing
 
