@@ -5,14 +5,16 @@
 [Full Project Guidelines](https://docs.google.com/document/d/1yglfaKPdiqf2WkTCSGhc9v3YeS2WUnlDj_EVHXUZTNk/edit)
 
 ## I started by listing out some MVPS / basic functionality I wanted to build out.
-* RENT:
-	* ability to pay for rent / view past payments
-* APPLIANCES
-	* report problems on appliances.
-* UTILITIES
-	* view utilities
-* BASIC NOTIFICATIONS
-	* Rent is Due
+### RENT:
+* e.g. ability to pay for rent / view past payments
+### APPLIANCES
+* e.g. report problems on appliances.
+### UTILITIES
+* e.g. view utilities
+### BASIC NOTIFICATIONS
+* e.g. Rent is Due
+### MESSAGES
+* communicate with landlord
 
 I spent a lot of my time thinking through the interaction on the home page.
 Some of the things I was thinking through were: 
@@ -30,17 +32,17 @@ I iterated through several different designs for the home page
 # Design 2
 ![homepage 2](https://s3.us-east-2.amazonaws.com/nestegg-demo/HomeMenu2.png)
 * I decided to remove the bottom navigation, because I figured that all of the main use cases were covered by the list items in the main menu, so why not simplify the screen?
-* I also added a hamburger drawer menu, which could contain navigation to other pages (settings, etc.)
-![drawer menu](https://s3.us-east-2.amazonaws.com/nestegg-demo/DrawerMenu.png)
 * I added a "message" icon beneath the "info" icon -- quick way to contact landlord, register complaints, etc.
 * Added NestEgg icon. 
+* I also added a hamburger drawer menu, which could contain navigation to other pages (settings, etc.)
+![drawer menu](https://s3.us-east-2.amazonaws.com/nestegg-demo/DrawerMenu.png)
 
 # Design 3
 ![homepage 3](https://s3.us-east-2.amazonaws.com/nestegg-demo/HomeMenu3.png)
 * I decided to switch from a LIST layout of the menu to the CARD layout for a couple of reasons. One was simply aesthetic - I wanted to try using a more visual look-and-feel, esp. as that is becoming more of a trend in app development. Users want to immediately be able to identify the path for their use case at-a-glance, without reading text. The second was that I figured that their might be many more use cases than the ones listed in Design 2. But I didn't want to keep increasing the length of my list: I want all the basic functionality to my accessible immediately from the home screen, without the user having to scroll. So I figured a card approach to categorizing app features would be a good way to handle scaling up in terms of features available on the app.
 * Moved notifications from a notification popup to a badge that'll appear on the category it pertains to. 
 
-# Drawer Menu
+# Add Your Residence
 ![homepage 3a](https://s3.us-east-2.amazonaws.com/nestegg-demo/AddHome.png)
 * First-time users are going to have to have some way to locate the apartment/house that they live at.
 
