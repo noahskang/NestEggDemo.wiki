@@ -40,7 +40,7 @@ I iterated through several different designs for the home page
 * I decided to switch from a LIST layout of the menu to the CARD layout for a couple of reasons. One was simply aesthetic - I wanted to try using a more visual look-and-feel, esp. as that is becoming more of a trend in app development. Users want to immediately be able to identify the path for their use case at-a-glance, without reading text. The second was that I figured that their might be many more use cases than the ones listed in Design 2. But I didn't want to keep increasing the length of my list: I want all the basic functionality to my accessible immediately from the home screen, without the user having to scroll. So I figured a card approach to categorizing app features would be a good way to handle scaling up in terms of features available on the app.
 * Moved notifications from a notification popup to a badge that'll appear on the category it pertains to. 
 
-# Design 3a
+# Drawer Menu
 ![homepage 3a](https://s3.us-east-2.amazonaws.com/nestegg-demo/AddHome.png)
 * First-time users are going to have to have some way to locate the apartment/house that they live at.
 
