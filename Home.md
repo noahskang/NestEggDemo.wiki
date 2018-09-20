@@ -1,5 +1,9 @@
 # Welcome to the NestEggDemo wiki!
 
+## Problem Statement / 
+“As a tenant I want to see the current status of my lease at a glance, and have instant access to important actions like paying rent and reporting maintenance issues.”
+[Full Project Guidelines](https://docs.google.com/document/d/1yglfaKPdiqf2WkTCSGhc9v3YeS2WUnlDj_EVHXUZTNk/edit)
+
 I spent most of my time thinking through the interaction on the home page.
 Some of the things I was thinking through were: 
 * What are the fundamental elements users need to see on this page? / What are the *most common use cases*?
